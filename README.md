@@ -54,4 +54,4 @@ Selecciona una opción:
 ```
 
 ## 👨‍💻 Autor
-Proyecto generado automáticamente como ejemplo educativo de C#.
+Proyecto ejemplo con fines educativo de C#.
